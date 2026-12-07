@@ -99,6 +99,8 @@ build-vscode/
 # Claude Code: private settings; scratch files per CLAUDE.md «Сохранение результатов»
 .claude/settings.local.json
 _work/
+.worktrees/
+.agents/update-backup/
 
 # Include vault/ with all contents (override global patterns)
 !vault/
